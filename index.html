@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Rivera — Full Stack Developer</title>
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <nav class="nav-container">
+        <a href="#home" class="nav-logo">Alex<span>Rivera</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <p class="hero-greeting reveal">Hello, I'm</p>
+          <h1 class="hero-name reveal">Alex Rivera</h1>
+          <h2 class="hero-role reveal">
+            <span class="typed-text" id="typedText"></span><span class="cursor">&nbsp;</span>
+          </h2>
+          <p class="hero-desc reveal">
+            I build accessible, performant web applications from concept to deployment —
+            crafting clean front-ends and robust APIs that scale.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+          <div class="hero-socials reveal">
+            <a href="#" aria-label="GitHub" class="social-link">GH</a>
+            <a href="#" aria-label="LinkedIn" class="social-link">IN</a>
+            <a href="#" aria-label="Twitter" class="social-link">TW</a>
+          </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll to about">
+          <span class="mouse"><span class="wheel"></span></span>
+        </a>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section about">
+        <div class="container">
+          <h2 class="section-title reveal">About <span>Me</span></h2>
+          <p class="section-subtitle reveal">A little background on who I am and what I do</p>
+          <div class="about-grid">
+            <div class="about-image reveal">
+              <div class="about-image-frame">
+                <div class="about-avatar">AR</div>
+              </div>
+            </div>
+            <div class="about-text reveal">
+              <h3>Full Stack Developer based in San Francisco</h3>
+              <p>
+                I'm a full stack developer with over 6 years of experience building
+                web applications that people love to use. I specialize in JavaScript,
+                TypeScript, React, and Node.js, with a strong focus on clean
+                architecture and user experience.
+              </p>
+              <p>
+                When I'm not coding, you'll find me contributing to open source,
+                mentoring junior developers, or exploring the latest in web
+                performance and accessibility.
+              </p>
+              <div class="about-stats">
+                <div class="stat">
+                  <span class="stat-number" data-count="6">0</span>
+                  <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number" data-count="48">0</span>
+                  <span class="stat-label">Projects Done</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number" data-count="27">0</span>
+                  <span class="stat-label">Happy Clients</span>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2 class="section-title reveal">My <span>Skills</span></h2>
+          <p class="section-subtitle reveal">Technologies and tools I work with every day</p>
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-icon">FE</div>
+              <h3>Frontend</h3>
+              <div class="skill-bars">
+                <div class="skill-bar" data-level="95"><span>HTML / CSS</span><div class="bar"><div class="bar-fill"></div></div></div>
+                <div class="skill-bar" data-level="90"><span>JavaScript / TypeScript</span><div class="bar"><div class="bar-fill"></div></div></div>
+                <div class="skill-bar" data-level="88"><span>React / Vue</span><div class="bar"><div class="bar-fill"></div></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon">BE</div>
+              <h3>Backend</h3>
+              <div class="skill-bars">
+                <div class="skill-bar" data-level="85"><span>Node.js / Express</span><div class="bar"><div class="bar-fill"></div></div></div>
+                <div class="skill-bar" data-level="82"><span>Python / Django</span><div class="bar"><div class="bar-fill"></div></div></div>
+                <div class="skill-bar" data-level="80"><span>PostgreSQL / MongoDB</span><div class="bar"><div class="bar-fill"></div></div></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon">OPS</div>
+              <h3>DevOps & Tools</h3>
+              <div class="skill-bars">
+                <div class="skill-bar" data-level="78"><span>Docker / Kubernetes</span><div class="bar"><div class="bar-fill"></div></div></div>
+                <div class="skill-bar" data-level="84"><span>Git / CI-CD</span><div class="bar"><div class="bar-fill"></div></div></div>
+                <div class="skill-bar" data-level="75"><span>AWS / Cloud</span><div class="bar"><div class="bar-fill"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tech-tags reveal">
+            <span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span>
+            <span>Express</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span>
+            <span>AWS</span><span>GraphQL</span><span>Tailwind</span><span>Vite</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2 class="section-title reveal">My <span>Projects</span></h2>
+          <p class="section-subtitle reveal">A selection of things I've built recently</p>
+          <div class="project-filters reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="api">APIs</button>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card reveal" data-category="web">
+              <div class="project-img">
+                <img src="https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Analytics dashboard" loading="lazy" />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">View Project</a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-tag">Web App</span>
+                <h3>Analytics Dashboard</h3>
+                <p>A real-time analytics platform with customizable widgets, built with React and D3.js.</p>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="web">
+              <div class="project-img">
+                <img src="https://images.pexels.com/photos/34577/pexels-photo.jpg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ecommerce platform" loading="lazy" />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">View Project</a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-tag">Web App</span>
+                <h3>Ecommerce Store</h3>
+                <p>Full-featured online shop with cart, checkout, and Stripe payments integration.</p>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="mobile">
+              <div class="project-img">
+                <img src="https://images.pexels.com/photos/147413/twitter-facebook-together-exchange-of-information-147413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Social mobile app" loading="lazy" />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">View Project</a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-tag">Mobile</span>
+                <h3>Social Connect</h3>
+                <p>Cross-platform social app with real-time messaging and push notifications.</p>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="api">
+              <div class="project-img">
+                <img src="https://images.pexels.com/photos/5561915/pexels-photo-5561915.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Data analytics API" loading="lazy" />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">View Project</a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-tag">API</span>
+                <h3>Insights API</h3>
+                <p>RESTful API serving aggregated business metrics with GraphQL and rate limiting.</p>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="web">
+              <div class="project-img">
+                <img src="https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Tablet analytics" loading="lazy" />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">View Project</a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-tag">Web App</span>
+                <h3>TaskFlow</h3>
+                <p>Collaborative project management tool with drag-and-drop boards and live updates.</p>
+              </div>
+            </article>
+            <article class="project-card reveal" data-category="mobile">
+              <div class="project-img">
+                <img src="https://images.pexels.com/photos/5444431/pexels-photo-5444431.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mobile app icons" loading="lazy" />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">View Project</a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-tag">Mobile</span>
+                <h3>Fitness Tracker</h3>
+                <p>Mobile-first fitness companion with workout logging and progress charts.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+          <p class="section-subtitle reveal">Have a project in mind? Let's talk about it.</p>
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <h3>Let's build something great together</h3>
+              <p>Whether you have a project to discuss, a role to fill, or just want to say hi, my inbox is always open.</p>
+              <ul class="contact-details">
+                <li><span class="detail-label">Email</span><span class="detail-value">alex@rivera.dev</span></li>
+                <li><span class="detail-label">Phone</span><span class="detail-value">+1 (415) 555-0142</span></li>
+                <li><span class="detail-label">Location</span><span class="detail-value">San Francisco, CA</span></li>
+              </ul>
+            </div>
+            <form class="contact-form reveal" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" />
+                <span class="error-msg" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" />
+                <span class="error-msg" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+                <span class="error-msg" id="subjectError"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+                <span class="error-msg" id="messageError"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+              <p class="form-success" id="formSuccess">Thanks! Your message has been sent. I'll get back to you soon.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Alex Rivera. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub">GH</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+          <a href="#" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
